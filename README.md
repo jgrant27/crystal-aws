@@ -1,3 +1,5 @@
+[![GitProof: Cryptographically Sealed](https://gitproof.legendrail.com/badge.svg)](https://gitproof.legendrail.com)
+
 # Crystal AWS
 
 This shard provides clients for various services on AWS. So far, clients implemented are:
